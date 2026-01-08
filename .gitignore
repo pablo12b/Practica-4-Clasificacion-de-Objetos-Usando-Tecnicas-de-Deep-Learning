@@ -1,0 +1,22 @@
+# Ignorar entorno virtual de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Ignorar carpeta de compilación de C++ (archivos temporales)
+build/
+
+# Ignorar ejecutables compilados (se deben recompilar en la máquina de quien lo baje)
+vision
+
+# Ignorar archivos generados (la secuencia de miles de imagenes)
+frames/
+
+# Ignorar configuraciones de editor
+.vscode/
+.idea/
+
+# Opcional: Ignorar videos muy pesados (GitHub tiene límite de 100MB)
+# Si tus videos de prueba son pequeños, puedes borrar estas líneas
+*.mp4
+*.avi
